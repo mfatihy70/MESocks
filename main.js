@@ -170,57 +170,65 @@ function paintSockDecorations() {
   });
 }
 
-// Gallery: tiles for the Instagram feed of instagram.com/mestore.at.
-// Instagram blocks server-side pulling of its images, so the tiles are
-// sock artwork by default. Give a tile an `img` URL in TILES and the
-// photo shows instead.
+// Gallery: photo tiles of designs hanging in the shop, plus a link to
+// the full parade on Instagram. Each tile carries an img URL; a tile
+// without one falls back to sock artwork.
 const TILES = [
   {
-    caption: "Vienna motifs",
-    likes: 214,
+    caption: "Starry Night",
+    img: "https://www.sockywocky.com/cdn/shop/files/Starry_Night.jpg?v=1773898263&width=600",
     tone: "t1",
-    sock: { body: "#4d7ba3", cuff: "#eaf4fc", motif: "checks" },
   },
   {
-    caption: "Paw patrol 🐾",
-    likes: 331,
-    tone: "t2",
-    sock: { body: "#7fae7a", cuff: "#eaf4fc", motif: "dots" },
-  },
-  {
-    caption: "Cloud cotton",
-    likes: 187,
+    caption: "Einstein Physics",
+    img: "https://www.sockywocky.com/cdn/shop/files/Einstein_Physics_1.jpg?v=1774832099&width=600",
     tone: "t3",
-    sock: { body: "#8fc1de", cuff: "#39678c", motif: "heart" },
   },
   {
-    caption: "Tiny feet",
-    likes: 256,
+    caption: "Hippotenuse",
+    img: "https://www.sockywocky.com/cdn/shop/files/HippotenuseYellow2.jpg?v=1789132759&width=600",
     tone: "t4",
-    sock: {
-      body: "#e0a86b",
-      cuff: "#eaf4fc",
-      motif: "stripes",
-      length: "short",
-    },
   },
   {
-    caption: "Riesenrad red",
-    likes: 402,
+    caption: "Fresh from the shelves",
+    img: "https://www.sockywocky.com/cdn/shop/files/1_10.png?v=1773236738&width=600",
+    tone: "t2",
+  },
+  {
+    caption: "A hundred designs to pick",
+    img: "https://www.sockywocky.com/cdn/shop/files/52.png?v=1773278312&width=600",
     tone: "t5",
-    sock: { body: "#39678c", cuff: "#cfe4f2", motif: "dots" },
   },
   {
-    caption: "Souvenir wall",
-    likes: 176,
+    caption: "Hi Stalker",
+    img: "https://www.sockywocky.com/cdn/shop/files/HiStalker2.jpg?v=1789132704&width=600",
     tone: "t6",
-    sock: { body: "#dc8b6d", cuff: "#eaf4fc", motif: "stripes" },
+  },
+  {
+    caption: "Purrfect for Reading",
+    img: "https://www.sockywocky.com/cdn/shop/files/Purrfect_for_Reading-2.png?v=1793895911&width=600",
+    tone: "t2",
+  },
+  {
+    caption: "It's Schnitzel Time",
+    img: "https://www.sockywocky.com/cdn/shop/files/It_sSchnitzelTime.png?v=1789574097&width=600",
+    tone: "t4",
+  },
+  {
+    caption: "Vienna",
+    img: "https://www.sockywocky.com/cdn/shop/files/Vienna2.png?v=1773270927&width=600",
+    tone: "t5",
+  },
+  {
+    caption: "IT Specialist",
+    img: "https://www.sockywocky.com/cdn/shop/files/IT_Specialist-3.png?v=1793972258&width=493",
+    tone: "t1",
   },
 ];
 
 function buildTile(tile) {
   const art = tile.img
-    ? `<img class="tile__img" src="${tile.img}" alt="Photo from our Instagram: ${tile.caption}" loading="lazy" />`
+    ? `<img class="tile__img" src="${tile.img}" alt="ME socks design: ${tile.caption}" loading="lazy" />`
     : sockSvg(tile.sock);
 
   return `
@@ -229,7 +237,7 @@ function buildTile(tile) {
         <span class="tile__badge" aria-hidden="true">📷</span>
         ${art}
       </div>
-      <figcaption>❤ ${tile.likes} · ${tile.caption}</figcaption>
+      <figcaption>${tile.likes ? `❤ ${tile.likes} · ` : ""}${tile.caption}</figcaption>
     </figure>`;
 }
 

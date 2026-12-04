@@ -47,6 +47,53 @@
             <li><a href="#gallery" data-spy="gallery">Gallery</a></li>
             <li><a href="#contact" data-spy="contact">Contact</a></li>
             <li><a href="#reviews" data-spy="reviews">Reviews</a></li>
+            <li class="navbar__social">
+              <a
+                class="navbar__icon-link"
+                href="https://maps.app.goo.gl/mGZ7d9idEZSRgZcF7"
+                target="_blank"
+                rel="noopener"
+                aria-label="Find us on Google Maps"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="17"
+                  height="17"
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path
+                    d="M12 21.2c-4.5-4.8-6.7-8.2-6.7-11a6.7 6.7 0 1 1 13.4 0c0 2.8-2.2 6.2-6.7 11z"
+                  />
+                  <circle cx="12" cy="10.2" r="2.4" />
+                </svg>
+              </a>
+              <a
+                class="navbar__icon-link"
+                href="https://www.instagram.com/mestore.at/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Follow us on Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="17"
+                  height="17"
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </li>
           </ul>
         </div>
       </nav>
@@ -62,7 +109,7 @@
             width="240"
             height="241"
           />
-          <p class="kicker reveal">Wollzeile · Stephansdom · 1st District</p>
+          <p class="kicker reveal">Wollzeile 5 · Stephansdom · 1st District</p>
           <h1 class="reveal">
             Cosy socks from the little street behind Stephansdom.
           </h1>
@@ -234,17 +281,16 @@
         </div>
       </section>
 
-      <!-- · · · Gallery: wall of Instagram tiles (drawn by main.js) · · · -->
+      <!-- · · · Gallery: wall of design photos (drawn by main.js) · · · -->
       <section class="gallery" id="gallery">
         <div class="wrap">
           <div class="section__head reveal">
-            <p class="kicker">Fresh off the timeline</p>
-            <h2>A little wall of our Instagram favourites</h2>
+            <p class="kicker">Fresh off the shelves</p>
+            <h2>A little wall of our favourite designs</h2>
             <p class="lede">
-              Right now these are placeholder tiles — Instagram keeps its photos
-              behind a login. The full parade of wool lives with us on
-              Instagram; add the photo links in <code>main.js</code> (the TILES
-              array) and they appear here.
+              A few of the designs hanging in the shop right now — from Starry
+              Night and Einstein to schnitzel time and Vienna souvenirs. The
+              full parade of wool lives with us on Instagram.
             </p>
           </div>
           <div class="gallery__grid" data-gallery></div>
@@ -282,7 +328,7 @@
                   <span class="contact__icon" aria-hidden="true">📍</span>
                   <div>
                     <small class="contact__label">Address</small>
-                    <div class="contact__value">Wollzeile, 1010 Wien</div>
+                    <div class="contact__value">Wollzeile 5, 1010 Wien</div>
                     <small class="contact__note"
                       >the little lane behind Stephansdom</small
                     >
@@ -293,8 +339,7 @@
                   <div>
                     <small class="contact__label">Phone</small>
                     <div class="contact__value">
-                      <a href="tel:+4311234567">+43 1 123 45 67</a>
-                      <em class="chip">placeholder</em>
+                      <a href="tel:+436703556923">+43 670 3556923</a>
                     </div>
                     <small class="contact__note">we answer with socks on</small>
                   </div>
@@ -316,12 +361,9 @@
                   <span class="contact__icon" aria-hidden="true">🕒</span>
                   <div>
                     <small class="contact__label">Hours</small>
-                    <div class="contact__value">
-                      Mon–Sat · 10:00–19:00
-                      <em class="chip">placeholder</em>
-                    </div>
+                    <div class="contact__value">Daily · 10:30–21:00</div>
                     <small class="contact__note"
-                      >closed on Sundays, socks sleep in</small
+                      >open every day, even Sundays</small
                     >
                   </div>
                 </li>
@@ -345,14 +387,14 @@
               </div>
             </div>
             <p class="contact__hint">
-              Phone, e-mail and hours above are placeholders — swap in the real
-              ones right here once confirmed.
+              E-mail above is still a placeholder — swap in the real one right
+              here once confirmed.
             </p>
           </div>
         </div>
       </section>
 
-      <!-- · · · Reviews: placeholder entries from Google Maps · · · -->
+      <!-- · · · Reviews: real five-star entries from Google Maps · · · -->
       <section class="reviews" id="reviews">
         <div class="wrap">
           <div class="section__head reveal">
@@ -369,14 +411,12 @@
                 ★★★★★
               </div>
               <blockquote class="review__text">
-                The cutest little shop in the Wollzeile! Socks for everyone — I
-                got Riesenrad ones for me and paw-print ones for my sister's
-                dog. The team was lovely.
+                A fantastic place.
               </blockquote>
               <footer class="review__meta">
-                <span class="review__name">Anna K.</span>
-                <span class="review__date">a month ago</span>
-                <em class="chip">placeholder</em>
+                <span class="review__name">Yaşar Mirza</span>
+                <span class="review__date">2 reviews · 3 weeks ago</span>
+                <em class="chip">new</em>
                 <span class="review__via">via Google Maps</span>
               </footer>
             </article>
@@ -389,32 +429,13 @@
                 ★★★★★
               </div>
               <blockquote class="review__text">
-                Perfect stop before the Figlmüller queue. Warm merino socks and
-                a friendly chat — Vienna in a nutshell.
+                I was very satisfied with the staff and the products 👍👌🏻 Top
+                service …
               </blockquote>
               <footer class="review__meta">
-                <span class="review__name">Thomas R.</span>
-                <span class="review__date">2 months ago</span>
-                <em class="chip">placeholder</em>
-                <span class="review__via">via Google Maps</span>
-              </footer>
-            </article>
-            <article class="review reveal">
-              <div
-                class="review__stars"
-                role="img"
-                aria-label="4 out of 5 stars"
-              >
-                ★★★★☆
-              </div>
-              <blockquote class="review__text">
-                Tiny store, big selection of designs. Washed my cotton ones five
-                times now and they still look new.
-              </blockquote>
-              <footer class="review__meta">
-                <span class="review__name">Elena M.</span>
-                <span class="review__date">3 months ago</span>
-                <em class="chip">placeholder</em>
+                <span class="review__name">Yttvhb</span>
+                <span class="review__date">3 reviews · 3 weeks ago</span>
+                <em class="chip">new</em>
                 <span class="review__via">via Google Maps</span>
               </footer>
             </article>
@@ -439,7 +460,7 @@
         <div class="wrap">
           <p class="footer__brand">ME · Socks &amp; Souvenir</p>
           <p class="footer__note">
-            Wollzeile · 1010 Wien - a small shop with warm feet and heart.
+            Wollzeile 5 · 1010 Wien - a small shop with warm feet and heart.
           </p>
           <p class="footer__fine">
             Made with <span aria-hidden="true">❤️</span> and cotton ·

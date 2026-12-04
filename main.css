@@ -462,6 +462,28 @@ a {
   color: #fff;
 }
 
+/* icon links to Google Maps and Instagram at the end of the navbar */
+.navbar__social {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 4px;
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+}
+
+.navbar__links a.navbar__icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 9px;
+  line-height: 1;
+}
+
+.navbar__icon-link svg {
+  display: block;
+}
+
 @media (max-width: 640px) {
   .navbar__tag {
     display: none;
